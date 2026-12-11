@@ -1,6 +1,6 @@
 {
   "name": "play-compliance-kit",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Scan an Android, Capacitor, Expo, React Native or Flutter app before you submit it to Google Play. Get a compliance report, a Data safety draft, a privacy policy and an account deletion page.",
   "type": "module",
   "bin": {
