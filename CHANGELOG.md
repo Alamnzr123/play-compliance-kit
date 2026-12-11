@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.2 (2026-12-11)
+
+- Ship the Claude Code skill in `skills/play-compliance`. It was missing from 0.1.0 and 0.1.1 because the `.gitignore` entry for the scan output also matched it.
+- Publish through npm staged publishing from GitHub Actions, with provenance.
+- Remove Gradle cache files from the test fixtures.
+
 ## 0.1.0 (2026-12-11)
 
 First release.
