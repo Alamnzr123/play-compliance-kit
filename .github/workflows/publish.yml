@@ -28,4 +28,4 @@ jobs:
             - run: npm test
             - name: Check the tag matches package.json
               run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
-            - run: npm publish --provenance --access public
+            - run: npm stage publish --provenance --access public
