@@ -1,0 +1,6 @@
+android {
+    defaultConfig {
+        applicationId = "id.example.flutter_shop"
+        targetSdk = 36
+    }
+}

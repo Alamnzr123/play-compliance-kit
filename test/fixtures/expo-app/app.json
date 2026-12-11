@@ -1,0 +1,6 @@
+{
+  "expo": {
+    "name": "Klinik Sehat",
+    "android": { "package": "id.example.klinik", "permissions": ["CAMERA", "android.permission.READ_CONTACTS"] }
+  }
+}

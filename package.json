@@ -1,0 +1,63 @@
+{
+  "name": "play-compliance-kit",
+  "version": "0.1.0",
+  "description": "Scan an Android, Capacitor, Expo, React Native or Flutter app before you submit it to Google Play. Get a compliance report, a Data safety draft, a privacy policy and an account deletion page.",
+  "type": "module",
+  "bin": {
+    "play-compliance": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "skills",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test \"test/*.test.mjs\"",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "google-play",
+    "play-store",
+    "play-console",
+    "data-safety",
+    "privacy-policy",
+    "android",
+    "capacitor",
+    "expo",
+    "react-native",
+    "flutter",
+    "compliance",
+    "permissions",
+    "account-deletion",
+    "claude-code",
+    "agent-skill"
+  ],
+  "author": "Rahmad Alamsyah Nazaruddin <admin@digass.my.id> (https://digass.my.id)",
+  "license": "MIT",
+  "homepage": "https://github.com/Alamnzr123/play-compliance-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Alamnzr123/play-compliance-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Alamnzr123/play-compliance-kit/issues"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

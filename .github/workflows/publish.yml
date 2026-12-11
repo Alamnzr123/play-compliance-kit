@@ -1,0 +1,31 @@
+name: Publish to npm
+
+# Runs when a version tag is pushed (git tag v0.1.1 && git push --tags).
+# Uses npm trusted publishing: no NPM_TOKEN secret, and provenance is attached automatically.
+# Set it up once on npmjs.com > play-compliance-kit > Settings > Trusted publishing:
+#   Publisher: GitHub Actions, owner Alamnzr123, repository play-compliance-kit, workflow publish.yml
+
+on:
+    push:
+        tags:
+            - 'v*'
+
+permissions:
+    contents: read
+    id-token: write
+
+jobs:
+    publish:
+        runs-on: ubuntu-latest
+        steps:
+            - uses: actions/checkout@v4
+            - uses: actions/setup-node@v4
+              with:
+                  node-version: 24
+            # Trusted publishing needs npm 11.5.1 or later.
+            - run: npm install -g npm@latest
+            - run: npm install --no-audit --no-fund
+            - run: npm test
+            - name: Check the tag matches package.json
+              run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
+            - run: npm publish --provenance --access public

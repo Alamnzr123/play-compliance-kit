@@ -1,0 +1,1 @@
+{ "name": "calculator", "dependencies": { "@capacitor/core": "^7.0.0" } }
